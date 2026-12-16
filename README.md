@@ -9,7 +9,7 @@ An advanced, real-time assistive technology solution designed to improve the ind
 
 ---
 
-## 🚀 Project Overview
+## Project Overview
 
 The **Interactive Assistive System for Visually Impaired** processes live video feeds to interpret the user's surroundings and translates them into comprehensive audio-verbal descriptions. By combining deep learning object detection, monocular depth estimation, and color profiling, the system delivers rich contextual details about nearby objects.
 
@@ -26,7 +26,7 @@ The **Interactive Assistive System for Visually Impaired** processes live video 
 
 ---
 
-## 🛠️ Features
+## Features
 
 1. Real-time object detection using a custom-trained YOLO model.
 2. Accurate distance calculation and depth estimation using MiDaS.
@@ -39,7 +39,7 @@ The **Interactive Assistive System for Visually Impaired** processes live video 
 
 ---
 
-## ⚙️ Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 
@@ -74,15 +74,15 @@ python vision_assistant.py
 
 ---
 
-## 📁 Dataset
+## Dataset
 
 Due to file size constraints and repository optimization limits, the training and testing datasets are hosted externally.
 
-👉 [Download the dataset from Google Drive](https://drive.google.com/drive/u/1/folders/18Y3NdboV1JD1H5Aq9cCg0xgEfLHFBKVP)
+[Download the dataset from Google Drive](https://drive.google.com/drive/u/1/folders/18Y3NdboV1JD1H5Aq9cCg0xgEfLHFBKVP)
 
 ---
 
-## 📊 Sample Output
+## Sample Output
 
 The system outputs verbal descriptions through audio (TTS) and displays them at the same time in the GUI console:
 
@@ -94,7 +94,7 @@ The system outputs verbal descriptions through audio (TTS) and displays them at 
 
 ---
 
-## 🤝 Acknowledgements
+## Acknowledgements
 
 We express our gratitude to the open-source community and the creators of the foundational tools powering this project:
 
@@ -106,6 +106,6 @@ We express our gratitude to the open-source community and the creators of the fo
 
 ---
 
-## 📝 License
+## License
 
 This project is open-source and available under the [MIT License](LICENSE).
